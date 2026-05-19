@@ -1,0 +1,14 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">YMWTech Logo</title>
+  <desc id="logoDesc">Geometric emblem representing digital content and mobile management services.</desc>
+  <rect width="256" height="256" rx="48" fill="url(#g1)"/>
+  <path d="M54 72L102 150L128 108L154 150L202 72" stroke="white" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="188" r="16" fill="white"/>
+  <defs>
+    <linearGradient id="g1" x1="22" y1="34" x2="226" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F6B5F"/>
+      <stop offset="0.5" stop-color="#1F2F5E"/>
+      <stop offset="1" stop-color="#C27B22"/>
+    </linearGradient>
+  </defs>
+</svg>

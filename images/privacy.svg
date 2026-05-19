@@ -1,0 +1,11 @@
+<svg width="320" height="200" viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="200" rx="32" fill="#f5f7f9"/>
+  <ellipse cx="160" cy="120" rx="90" ry="60" fill="#e0e6ed"/>
+  <rect x="100" y="70" width="120" height="80" rx="18" fill="#fff" stroke="#0f6b5f" stroke-width="4"/>
+  <rect x="140" y="110" width="40" height="24" rx="8" fill="#c27b22"/>
+  <ellipse cx="160" cy="122" rx="8" ry="8" fill="#fff"/>
+  <rect x="132" y="54" width="56" height="36" rx="18" fill="#0f6b5f"/>
+  <rect x="148" y="62" width="24" height="20" rx="10" fill="#fff"/>
+  <rect x="154" y="68" width="12" height="8" rx="4" fill="#0f6b5f"/>
+  <text x="160" y="190" text-anchor="middle" font-size="16" fill="#5a646e" font-family="Arial, sans-serif">Privacy & Security</text>
+</svg>
